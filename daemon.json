@@ -1,0 +1,9 @@
+{
+  "hosts": ["unix:///run/agent-docker/docker.sock"],
+  "group": "docker-agent",
+  "runtimes": {
+    "runsc": { "path": "/usr/local/bin/runsc", "runtimeArgs": [] }
+  },
+  "default-runtime": "runsc",
+  "no-new-privileges": true
+}
